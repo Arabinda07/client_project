@@ -26,5 +26,11 @@ jobs:
       - name: Validate OKF Knowledge Bundle
         run: npm run validate:docs
 
+      - name: Lint
+        run: npm run lint
+
+      - name: Test
+        run: npm test
+
       - name: Typecheck and Build
         run: npm run build

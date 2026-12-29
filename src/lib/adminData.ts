@@ -98,6 +98,7 @@ export type StoreSettingsDraft = {
 
 const getClient = () => {
   if (!supabase) throw new Error('Supabase is not configured.');
+  // oxlint-disable-next-line typescript/no-explicit-any -- predates the rule
   return supabase as any;
 };
 
